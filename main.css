@@ -1,0 +1,53 @@
+body {
+    background-color: rgb(255, 255, 49);
+}
+
+.note {
+    width: 300px;
+    height: 300px;
+    background-color: burlywood;
+    position: absolute;
+}
+
+.page-title {
+    font-size: 50px;
+    color: #000000;
+    background-color: aqua;
+    text-align: center;
+    font-family: "Cossette Titre", sans-serif;
+    padding: 20px;
+}
+
+.add-note-btn {
+    width: 200px;
+    height: 50px;
+    font-weight: 800;
+}
+
+ 
+.add-note-btn:hover {
+    background-color: rgb(251, 0, 0);
+}
+
+.toolbar {
+    text-align: right;
+    height: 30px;
+    background-color:  black;
+}
+
+.delete {
+    font-size: 18px;
+    font-weight: 600;
+    margin-right: 10px;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.editable {
+    background-color:aliceblue;
+    width: 96%;
+    overflow: hidden;
+    margin: auto;
+    margin-top: 3px;
+    padding: 10px;
+}
